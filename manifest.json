@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "io.github.tug-benson.power-managment",
   "name": "Power Managment",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Power & idle manager — screensaver, display-off, auto-lock, AC/battery suspend and lid-switch from the bar. Edits hypridle + logind drop-in via pkexec, auto-hides battery/lid on desktop.",
   "author": "tug-benson",
   "license": "MIT",
