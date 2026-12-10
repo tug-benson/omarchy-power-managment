@@ -36,12 +36,12 @@ BarWidget {
     implicitHeight: barSize
     onBarChanged: injectPanel()
 
-    // Nerd Font: 󰐦 power-settings, 󰂄 AC, 󰁹 battery
+    // Nerd Font: 󰐥 md-power (U+F0425), 󰂄 AC, 󰁹 battery
     BarIconButton {
         id: button
         anchors.fill: parent
         bar: root.bar
-        text: !root.hypridleOk ? "󰅺" : (service && service.onBattery ? "󰁹" : "󰐦")
+        text: !root.hypridleOk ? "󰅺" : (service && service.onBattery ? "󰁹" : "󰐥")
         tooltipText: !root.hypridleOk ? "Power: hypridle inactive"
                    : service ? ("󰒲 " + saverText + " · 󰌾 " + lockText + (service.lidPresent ? " · 󰒋 " + service.handleLidSwitch : "") + " — click to manage")
                    : "Power Managment — click to manage"
