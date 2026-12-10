@@ -148,7 +148,7 @@ Panel {
                         Text {
                             id: heroIcon
                             textFormat: Text.PlainText
-                            text: "󰐦"
+                            text: "󰐥"
                             font.family: "JetBrainsMono Nerd Font"
                             font.pixelSize: Style.font.display
                             color: root.bar ? root.bar.foreground : Commons.Color.accent
